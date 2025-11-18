@@ -53,5 +53,6 @@ public class Main
         String updatedAddress = jsonPath1.getString("address");
         System.out.println("Updated Address ✅"+updatedAddress);
 
+
     }
 }
